@@ -23,7 +23,7 @@ venv/
 *.csv
 *.parquet
 
-# Ignore Terraform state files
+# Ignore Terraform state and backup files
 *.tfstate
 *.tfstate.backup
 crash.log
@@ -32,8 +32,14 @@ override.tf.json
 terraform.tfvars
 terraform.tfvars.json
 
-# Ignore Terraform working directory
+# Ignore Terraform working directory and providers
 .terraform/
+*.exe
+*.zip
+*.tar.gz
+
+# ✅ VERY IMPORTANT: prevent committing large Terraform binary plugins
+terraform/.terraform/
 
 # Ignore VS Code settings (optional)
 .vscode/
@@ -42,7 +48,6 @@ terraform.tfvars.json
 .DS_Store
 Thumbs.db
 
-# Ignore large data or binaries (optional)
-*.zip
-*.tar.gz
-*.exe
+# GitHub backup or temporary files
+*.swp
+*.swo
