@@ -1,3 +1,48 @@
-.terraform/
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Ignore virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# Ignore logs and output files
+*.log
+*.out
+*.tmp
+
+# Ignore Jupyter notebooks (optional)
+*.ipynb
+
+# Ignore local data files (optional if data is private)
+*.csv
+*.parquet
+
+# Ignore Terraform state files
 *.tfstate
 *.tfstate.backup
+crash.log
+override.tf
+override.tf.json
+terraform.tfvars
+terraform.tfvars.json
+
+# Ignore Terraform working directory
+.terraform/
+
+# Ignore VS Code settings (optional)
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore large data or binaries (optional)
+*.zip
+*.tar.gz
+*.exe
